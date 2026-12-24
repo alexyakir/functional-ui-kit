@@ -24,6 +24,9 @@ Each Figma variable has a direct counterpart in CSS, so there's no confusion. Th
 </ul>
 
 
+# For AI agents
+[llms.txt](https://alexyakir.github.io/functional-ui-kit/llms.txt) says what the kit is and when to use it. [components.md](https://alexyakir.github.io/functional-ui-kit/components.md) has every component with its props and an example.
+
 # Setup
 ### Install
 Install the latest version from NPM.
