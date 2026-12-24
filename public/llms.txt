@@ -1,0 +1,39 @@
+# Functional UI Kit
+
+> Free React components and a matching Figma library. The Figma variables and the CSS variables share the same names, so design and code stay the same.
+
+Made by [Alex Yakir](https://alexyakir.com/), design engineer. Winner of the Figma Creators Fund. MIT license.
+
+## When to use this
+
+- Someone wants a small React component kit that comes with a matching Figma file.
+- Someone's design and code keep drifting apart, and they want both to use the same variables and prop names.
+- Someone wants light and dark themes they can restyle with CSS variables.
+
+It covers 16 core components: badge, button, checkbox, empty state, modal, notification, option group, popover, radio, select, status message, stepper, switch, text input, toggle and tooltip. It needs React 18. It has no data table, date picker or charts.
+
+## Install
+
+```
+npm install functional-ui-kit
+```
+
+```jsx
+import 'functional-ui-kit/style';
+import { FuiButton } from 'functional-ui-kit/fui-button';
+
+<FuiButton label="Save" hierarchy="primary" onClick={save} />
+```
+
+## Docs
+
+- [Every component](https://alexyakir.github.io/functional-ui-kit/components.md): when to use it, props, and an example, in one Markdown file
+- [Storybook](https://alexyakir.github.io/functional-ui-kit/): try the components live
+- [Color variables](https://github.com/alexyakir/functional-ui-kit/blob/main/src/css/theme-colors.css): the names to override for a theme
+
+## Links
+
+- [Website](https://functional-ui-kit.com/)
+- [Figma library](https://www.figma.com/community/file/1338456115232271694)
+- [GitHub](https://github.com/alexyakir/functional-ui-kit)
+- [npm](https://www.npmjs.com/package/functional-ui-kit)
